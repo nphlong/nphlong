@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm Long
 
-<!--
-**nphlong/nphlong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior SIEM, Data & Platform Engineer at NAB Innovation Centre Vietnam.
 
-Here are some ideas to get you started:
+I build security data platforms and infrastructure automation—spanning Splunk log ingestion and platform uplift, next-gen SIEM architectures on Databricks, HashiCorp Vault secret rotation, and CI/CD-driven cloud pipelines.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Main domains:** Security data platforms · SIEM architecture · Infrastructure automation · Data pipelines
+
+**Featured repos:**
+- [`Splunk-SIEM-DevOps-Lab`](https://github.com/nphlong/Splunk-SIEM-DevOps-Lab) — Splunk Validated Architecture (C3/C13) deployed with Terraform, Ansible, and Docker
+- [`SIEM-Databricks-CICD-Lab`](https://github.com/nphlong/SIEM-Databricks-CICD-Lab) — Databricks Asset Bundles & Terraform CI/CD across dev/stg/prod
+- [`FHIR-ETL-Pipeline`](https://github.com/nphlong/FHIR-ETL-Pipeline) — Healthcare FHIR ETL pipeline with Airflow, S3, and data-quality checks
+- [`LexiMD`](https://github.com/nphlong/LexiMD) — AI-assisted Markdown notes app for iOS and Android with rendered diagrams (React Native / Expo)
+
+
+
+
+
+
+
+
+
